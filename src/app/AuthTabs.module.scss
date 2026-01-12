@@ -1,0 +1,28 @@
+.logo {
+  font-size: 1.2rem;
+}
+
+.tabs {
+  display: flex;
+  justify-content: space-between;
+  margin: 2rem;
+}
+
+.tab {
+  border-radius: 6px;
+  text-align: center;
+  padding: 15px;
+  text-decoration: none;
+  border: 1px solid #fff;
+  width: 15%;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  background: #3ea9f5;
+  color: #fff;
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
